@@ -5,8 +5,8 @@
   "store": "marcianise-aurno",
   "categories_expected": 16,
   "categories_downloaded": 16,
-  "unique_products_positive_price": 10354,
-  "android_food_products_positive_price": 7385,
+  "unique_products_positive_price": 10359,
+  "android_food_products_positive_price": 7390,
   "android_food_categories": 11,
   "android_low_price_rows": 477,
   "android_low_price_rows_with_kg_reference": 477,
@@ -31,21 +31,21 @@
     },
     "10004": {
       "name": "Colazione, merenda e dolci",
-      "totalResults": 1579,
-      "received": 1579,
+      "totalResults": 1580,
+      "received": 1580,
       "positive_price_products": 1578
     },
     "10005": {
       "name": "Cura della persona",
-      "totalResults": 1441,
-      "received": 1441,
-      "positive_price_products": 1440
+      "totalResults": 1442,
+      "received": 1442,
+      "positive_price_products": 1441
     },
     "10006": {
       "name": "Frutta e verdura",
-      "totalResults": 496,
-      "received": 496,
-      "positive_price_products": 490
+      "totalResults": 497,
+      "received": 497,
+      "positive_price_products": 491
     },
     "10007": {
       "name": "Gastronomia e pasta fresca",
@@ -55,9 +55,9 @@
     },
     "10008": {
       "name": "Gelati e surgelati",
-      "totalResults": 352,
-      "received": 352,
-      "positive_price_products": 352
+      "totalResults": 354,
+      "received": 354,
+      "positive_price_products": 354
     },
     "10009": {
       "name": "Latte, burro, uova e yogurt",
@@ -67,9 +67,9 @@
     },
     "10010": {
       "name": "Pane e pasticceria",
-      "totalResults": 506,
-      "received": 506,
-      "positive_price_products": 506
+      "totalResults": 505,
+      "received": 505,
+      "positive_price_products": 505
     },
     "10011": {
       "name": "Pesce",
@@ -79,9 +79,9 @@
     },
     "10012": {
       "name": "Prodotti alimentari",
-      "totalResults": 1675,
-      "received": 1675,
-      "positive_price_products": 1675
+      "totalResults": 1678,
+      "received": 1678,
+      "positive_price_products": 1678
     },
     "10013": {
       "name": "Salumi e formaggi",
@@ -103,10 +103,10 @@
     },
     "10016": {
       "name": "Tutto per la casa",
-      "totalResults": 966,
-      "received": 966,
-      "positive_price_products": 964
+      "totalResults": 965,
+      "received": 965,
+      "positive_price_products": 963
     }
   },
-  "merged_at": "2026-11-28T14:39:25.230277+00:00"
+  "merged_at": "2026-11-29T14:40:56.852397+00:00"
 }
