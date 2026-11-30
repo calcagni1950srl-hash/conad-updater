@@ -8,8 +8,8 @@
   "unique_products_positive_price": 10359,
   "android_food_products_positive_price": 7390,
   "android_food_categories": 11,
-  "android_low_price_rows": 477,
-  "android_low_price_rows_with_kg_reference": 477,
+  "android_low_price_rows": 482,
+  "android_low_price_rows_with_kg_reference": 482,
   "categories": {
     "10001": {
       "name": "Amici animali",
@@ -19,9 +19,9 @@
     },
     "10002": {
       "name": "Acqua, bevande, vino e alcolici",
-      "totalResults": 1193,
-      "received": 1193,
-      "positive_price_products": 1193
+      "totalResults": 1192,
+      "received": 1192,
+      "positive_price_products": 1192
     },
     "10003": {
       "name": "Carne",
@@ -31,9 +31,9 @@
     },
     "10004": {
       "name": "Colazione, merenda e dolci",
-      "totalResults": 1580,
-      "received": 1580,
-      "positive_price_products": 1578
+      "totalResults": 1579,
+      "received": 1579,
+      "positive_price_products": 1577
     },
     "10005": {
       "name": "Cura della persona",
@@ -43,15 +43,15 @@
     },
     "10006": {
       "name": "Frutta e verdura",
-      "totalResults": 497,
-      "received": 497,
-      "positive_price_products": 491
+      "totalResults": 499,
+      "received": 499,
+      "positive_price_products": 493
     },
     "10007": {
       "name": "Gastronomia e pasta fresca",
-      "totalResults": 234,
-      "received": 234,
-      "positive_price_products": 234
+      "totalResults": 235,
+      "received": 235,
+      "positive_price_products": 235
     },
     "10008": {
       "name": "Gelati e surgelati",
@@ -73,9 +73,9 @@
     },
     "10011": {
       "name": "Pesce",
-      "totalResults": 39,
-      "received": 39,
-      "positive_price_products": 38
+      "totalResults": 38,
+      "received": 38,
+      "positive_price_products": 37
     },
     "10012": {
       "name": "Prodotti alimentari",
@@ -108,5 +108,5 @@
       "positive_price_products": 963
     }
   },
-  "merged_at": "2026-11-29T14:40:56.852397+00:00"
+  "merged_at": "2026-11-30T17:34:11.889918+00:00"
 }
