@@ -1,6 +1,6 @@
 {
   "status": "VALID",
-  "checked_at": "2026-11-27T15:43:01.982019+00:00",
+  "checked_at": "2026-12-02T00:27:33.200716+00:00",
   "store": {
     "site": "familasud",
     "alias": "teverola",
@@ -9,16 +9,16 @@
     "selexCode": "163711"
   },
   "database": "prezzi_famila.db",
-  "unique_products": 10313,
-  "sum_category_total_results": 10317,
-  "fetched_rows_before_dedup": 10317,
+  "unique_products": 10441,
+  "sum_category_total_results": 10445,
+  "fetched_rows_before_dedup": 10445,
   "bad_price": 0,
   "empty_name": 0,
   "duplicate_product_key": 0,
-  "quantity_text_missing": 10313,
-  "unit_price_present": 10295,
+  "quantity_text_missing": 10441,
+  "unit_price_present": 10420,
   "saleable_false": 1,
-  "distinct_categories": 386,
+  "distinct_categories": 382,
   "failed_pages": 0,
   "category_stats": [
     {
@@ -32,65 +32,65 @@
     {
       "code": "10013",
       "label": "Salumi e formaggi",
-      "totalPages": 23,
-      "totalResults": 458,
-      "rowsFetched": 458,
+      "totalPages": 25,
+      "totalResults": 482,
+      "rowsFetched": 482,
       "failedPages": []
     },
     {
       "code": "10007",
       "label": "Gastronomia e pasta fresca",
-      "totalPages": 9,
-      "totalResults": 171,
-      "rowsFetched": 171,
+      "totalPages": 10,
+      "totalResults": 182,
+      "rowsFetched": 182,
       "failedPages": []
     },
     {
       "code": "10009",
       "label": "Latte, burro, uova e yogurt",
-      "totalPages": 33,
-      "totalResults": 643,
-      "rowsFetched": 643,
+      "totalPages": 36,
+      "totalResults": 714,
+      "rowsFetched": 714,
       "failedPages": []
     },
     {
       "code": "10003",
       "label": "Carne",
-      "totalPages": 8,
-      "totalResults": 156,
-      "rowsFetched": 156,
+      "totalPages": 9,
+      "totalResults": 161,
+      "rowsFetched": 161,
       "failedPages": []
     },
     {
       "code": "10011",
       "label": "Pesce",
       "totalPages": 4,
-      "totalResults": 69,
-      "rowsFetched": 69,
+      "totalResults": 74,
+      "rowsFetched": 74,
       "failedPages": []
     },
     {
       "code": "10004",
       "label": "Colazione, merenda e dolci",
-      "totalPages": 84,
-      "totalResults": 1676,
-      "rowsFetched": 1676,
+      "totalPages": 85,
+      "totalResults": 1684,
+      "rowsFetched": 1684,
       "failedPages": []
     },
     {
       "code": "10012",
       "label": "Prodotti alimentari",
-      "totalPages": 100,
-      "totalResults": 1984,
-      "rowsFetched": 1984,
+      "totalPages": 99,
+      "totalResults": 1973,
+      "rowsFetched": 1973,
       "failedPages": []
     },
     {
       "code": "10010",
       "label": "Pane e pasticceria",
-      "totalPages": 23,
-      "totalResults": 459,
-      "rowsFetched": 459,
+      "totalPages": 24,
+      "totalResults": 467,
+      "rowsFetched": 467,
       "failedPages": []
     },
     {
@@ -104,33 +104,33 @@
     {
       "code": "10002",
       "label": "Acqua, bevande, vino e alcolici",
-      "totalPages": 52,
-      "totalResults": 1023,
-      "rowsFetched": 1023,
+      "totalPages": 53,
+      "totalResults": 1048,
+      "rowsFetched": 1048,
       "failedPages": []
     },
     {
       "code": "10015",
       "label": "Tutto per il bambino",
-      "totalPages": 9,
-      "totalResults": 176,
-      "rowsFetched": 176,
+      "totalPages": 10,
+      "totalResults": 182,
+      "rowsFetched": 182,
       "failedPages": []
     },
     {
       "code": "10001",
       "label": "Amici animali",
       "totalPages": 17,
-      "totalResults": 332,
-      "rowsFetched": 332,
+      "totalResults": 326,
+      "rowsFetched": 326,
       "failedPages": []
     },
     {
       "code": "10005",
       "label": "Cura della persona",
       "totalPages": 65,
-      "totalResults": 1293,
-      "rowsFetched": 1293,
+      "totalResults": 1284,
+      "rowsFetched": 1284,
       "failedPages": []
     },
     {
@@ -144,9 +144,9 @@
     {
       "code": "10014",
       "label": "Tempo libero",
-      "totalPages": 6,
-      "totalResults": 103,
-      "rowsFetched": 103,
+      "totalPages": 5,
+      "totalResults": 94,
+      "rowsFetched": 94,
       "failedPages": []
     }
   ]
