@@ -5,11 +5,11 @@
   "store": "marcianise-aurno",
   "categories_expected": 16,
   "categories_downloaded": 16,
-  "unique_products_positive_price": 10354,
-  "android_food_products_positive_price": 7389,
+  "unique_products_positive_price": 10357,
+  "android_food_products_positive_price": 7393,
   "android_food_categories": 11,
-  "android_low_price_rows": 483,
-  "android_low_price_rows_with_kg_reference": 483,
+  "android_low_price_rows": 486,
+  "android_low_price_rows_with_kg_reference": 486,
   "categories": {
     "10001": {
       "name": "Amici animali",
@@ -19,33 +19,33 @@
     },
     "10002": {
       "name": "Acqua, bevande, vino e alcolici",
-      "totalResults": 1194,
-      "received": 1194,
-      "positive_price_products": 1194
+      "totalResults": 1195,
+      "received": 1195,
+      "positive_price_products": 1195
     },
     "10003": {
       "name": "Carne",
-      "totalResults": 197,
-      "received": 197,
-      "positive_price_products": 196
+      "totalResults": 198,
+      "received": 198,
+      "positive_price_products": 197
     },
     "10004": {
       "name": "Colazione, merenda e dolci",
-      "totalResults": 1577,
-      "received": 1577,
-      "positive_price_products": 1575
+      "totalResults": 1576,
+      "received": 1576,
+      "positive_price_products": 1574
     },
     "10005": {
       "name": "Cura della persona",
-      "totalResults": 1439,
-      "received": 1439,
-      "positive_price_products": 1438
+      "totalResults": 1438,
+      "received": 1438,
+      "positive_price_products": 1437
     },
     "10006": {
       "name": "Frutta e verdura",
-      "totalResults": 501,
-      "received": 501,
-      "positive_price_products": 495
+      "totalResults": 499,
+      "received": 499,
+      "positive_price_products": 493
     },
     "10007": {
       "name": "Gastronomia e pasta fresca",
@@ -55,21 +55,21 @@
     },
     "10008": {
       "name": "Gelati e surgelati",
-      "totalResults": 352,
-      "received": 352,
-      "positive_price_products": 352
+      "totalResults": 351,
+      "received": 351,
+      "positive_price_products": 351
     },
     "10009": {
       "name": "Latte, burro, uova e yogurt",
-      "totalResults": 663,
-      "received": 663,
-      "positive_price_products": 663
+      "totalResults": 664,
+      "received": 664,
+      "positive_price_products": 664
     },
     "10010": {
       "name": "Pane e pasticceria",
-      "totalResults": 498,
-      "received": 498,
-      "positive_price_products": 498
+      "totalResults": 499,
+      "received": 499,
+      "positive_price_products": 499
     },
     "10011": {
       "name": "Pesce",
@@ -79,15 +79,15 @@
     },
     "10012": {
       "name": "Prodotti alimentari",
-      "totalResults": 1680,
-      "received": 1680,
-      "positive_price_products": 1680
+      "totalResults": 1682,
+      "received": 1682,
+      "positive_price_products": 1682
     },
     "10013": {
       "name": "Salumi e formaggi",
-      "totalResults": 458,
-      "received": 458,
-      "positive_price_products": 458
+      "totalResults": 460,
+      "received": 460,
+      "positive_price_products": 460
     },
     "10014": {
       "name": "Tempo libero",
@@ -108,5 +108,5 @@
       "positive_price_products": 963
     }
   },
-  "merged_at": "2026-12-05T14:49:36.824665+00:00"
+  "merged_at": "2026-12-06T14:49:22.752017+00:00"
 }
