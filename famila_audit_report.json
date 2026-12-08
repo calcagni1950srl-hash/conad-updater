@@ -1,6 +1,6 @@
 {
   "status": "VALID",
-  "checked_at": "2026-12-03T05:42:37.503562+00:00",
+  "checked_at": "2026-12-08T17:18:38.448547+00:00",
   "store": {
     "site": "familasud",
     "alias": "teverola",
@@ -9,144 +9,144 @@
     "selexCode": "163711"
   },
   "database": "prezzi_famila.db",
-  "unique_products": 10389,
-  "sum_category_total_results": 10393,
-  "fetched_rows_before_dedup": 10393,
+  "unique_products": 10573,
+  "sum_category_total_results": 10576,
+  "fetched_rows_before_dedup": 10576,
   "bad_price": 0,
   "empty_name": 0,
   "duplicate_product_key": 0,
-  "quantity_text_missing": 10389,
-  "unit_price_present": 10368,
+  "quantity_text_missing": 10573,
+  "unit_price_present": 10556,
   "saleable_false": 1,
-  "distinct_categories": 381,
+  "distinct_categories": 387,
   "failed_pages": 0,
   "category_stats": [
     {
       "code": "10006",
       "label": "Frutta e verdura",
-      "totalPages": 23,
-      "totalResults": 443,
-      "rowsFetched": 443,
+      "totalPages": 24,
+      "totalResults": 468,
+      "rowsFetched": 468,
       "failedPages": []
     },
     {
       "code": "10013",
       "label": "Salumi e formaggi",
-      "totalPages": 23,
-      "totalResults": 456,
-      "rowsFetched": 456,
+      "totalPages": 25,
+      "totalResults": 481,
+      "rowsFetched": 481,
       "failedPages": []
     },
     {
       "code": "10007",
       "label": "Gastronomia e pasta fresca",
-      "totalPages": 9,
-      "totalResults": 179,
-      "rowsFetched": 179,
+      "totalPages": 10,
+      "totalResults": 187,
+      "rowsFetched": 187,
       "failedPages": []
     },
     {
       "code": "10009",
       "label": "Latte, burro, uova e yogurt",
-      "totalPages": 34,
-      "totalResults": 673,
-      "rowsFetched": 673,
+      "totalPages": 36,
+      "totalResults": 719,
+      "rowsFetched": 719,
       "failedPages": []
     },
     {
       "code": "10003",
       "label": "Carne",
       "totalPages": 9,
-      "totalResults": 163,
-      "rowsFetched": 163,
+      "totalResults": 167,
+      "rowsFetched": 167,
       "failedPages": []
     },
     {
       "code": "10011",
       "label": "Pesce",
       "totalPages": 4,
-      "totalResults": 70,
-      "rowsFetched": 70,
+      "totalResults": 77,
+      "rowsFetched": 77,
       "failedPages": []
     },
     {
       "code": "10004",
       "label": "Colazione, merenda e dolci",
-      "totalPages": 85,
-      "totalResults": 1692,
-      "rowsFetched": 1692,
+      "totalPages": 86,
+      "totalResults": 1703,
+      "rowsFetched": 1703,
       "failedPages": []
     },
     {
       "code": "10012",
       "label": "Prodotti alimentari",
-      "totalPages": 99,
-      "totalResults": 1969,
-      "rowsFetched": 1969,
+      "totalPages": 100,
+      "totalResults": 1998,
+      "rowsFetched": 1998,
       "failedPages": []
     },
     {
       "code": "10010",
       "label": "Pane e pasticceria",
       "totalPages": 24,
-      "totalResults": 466,
-      "rowsFetched": 466,
+      "totalResults": 479,
+      "rowsFetched": 479,
       "failedPages": []
     },
     {
       "code": "10008",
       "label": "Gelati e surgelati",
       "totalPages": 19,
-      "totalResults": 377,
-      "rowsFetched": 377,
+      "totalResults": 378,
+      "rowsFetched": 378,
       "failedPages": []
     },
     {
       "code": "10002",
       "label": "Acqua, bevande, vino e alcolici",
-      "totalPages": 53,
-      "totalResults": 1051,
-      "rowsFetched": 1051,
+      "totalPages": 54,
+      "totalResults": 1078,
+      "rowsFetched": 1078,
       "failedPages": []
     },
     {
       "code": "10015",
       "label": "Tutto per il bambino",
       "totalPages": 10,
-      "totalResults": 183,
-      "rowsFetched": 183,
+      "totalResults": 189,
+      "rowsFetched": 189,
       "failedPages": []
     },
     {
       "code": "10001",
       "label": "Amici animali",
-      "totalPages": 17,
-      "totalResults": 327,
-      "rowsFetched": 327,
+      "totalPages": 16,
+      "totalResults": 320,
+      "rowsFetched": 320,
       "failedPages": []
     },
     {
       "code": "10005",
       "label": "Cura della persona",
-      "totalPages": 65,
-      "totalResults": 1283,
-      "rowsFetched": 1283,
+      "totalPages": 64,
+      "totalResults": 1278,
+      "rowsFetched": 1278,
       "failedPages": []
     },
     {
       "code": "10016",
       "label": "Tutto per la casa",
       "totalPages": 49,
-      "totalResults": 966,
-      "rowsFetched": 966,
+      "totalResults": 964,
+      "rowsFetched": 964,
       "failedPages": []
     },
     {
       "code": "10014",
       "label": "Tempo libero",
       "totalPages": 5,
-      "totalResults": 95,
-      "rowsFetched": 95,
+      "totalResults": 90,
+      "rowsFetched": 90,
       "failedPages": []
     }
   ]
