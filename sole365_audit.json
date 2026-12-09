@@ -5,8 +5,8 @@
   "store": "marcianise-aurno",
   "categories_expected": 16,
   "categories_downloaded": 16,
-  "unique_products_positive_price": 10091,
-  "android_food_products_positive_price": 7136,
+  "unique_products_positive_price": 10094,
+  "android_food_products_positive_price": 7139,
   "android_food_categories": 11,
   "android_low_price_rows": 469,
   "android_low_price_rows_with_kg_reference": 469,
@@ -19,9 +19,9 @@
     },
     "10002": {
       "name": "Acqua, bevande, vino e alcolici",
-      "totalResults": 1159,
-      "received": 1159,
-      "positive_price_products": 1159
+      "totalResults": 1160,
+      "received": 1160,
+      "positive_price_products": 1160
     },
     "10003": {
       "name": "Carne",
@@ -31,9 +31,9 @@
     },
     "10004": {
       "name": "Colazione, merenda e dolci",
-      "totalResults": 1559,
-      "received": 1559,
-      "positive_price_products": 1557
+      "totalResults": 1558,
+      "received": 1558,
+      "positive_price_products": 1556
     },
     "10005": {
       "name": "Cura della persona",
@@ -61,15 +61,15 @@
     },
     "10009": {
       "name": "Latte, burro, uova e yogurt",
-      "totalResults": 653,
-      "received": 653,
-      "positive_price_products": 653
+      "totalResults": 652,
+      "received": 652,
+      "positive_price_products": 652
     },
     "10010": {
       "name": "Pane e pasticceria",
-      "totalResults": 451,
-      "received": 451,
-      "positive_price_products": 451
+      "totalResults": 452,
+      "received": 452,
+      "positive_price_products": 452
     },
     "10011": {
       "name": "Pesce",
@@ -79,15 +79,15 @@
     },
     "10012": {
       "name": "Prodotti alimentari",
-      "totalResults": 1588,
-      "received": 1588,
-      "positive_price_products": 1588
+      "totalResults": 1590,
+      "received": 1590,
+      "positive_price_products": 1590
     },
     "10013": {
       "name": "Salumi e formaggi",
-      "totalResults": 448,
-      "received": 448,
-      "positive_price_products": 448
+      "totalResults": 449,
+      "received": 449,
+      "positive_price_products": 449
     },
     "10014": {
       "name": "Tempo libero",
@@ -108,5 +108,5 @@
       "positive_price_products": 955
     }
   },
-  "merged_at": "2026-12-08T17:18:59.096001+00:00"
+  "merged_at": "2026-12-09T19:33:44.685031+00:00"
 }
