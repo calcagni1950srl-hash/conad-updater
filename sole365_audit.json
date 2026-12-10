@@ -5,23 +5,23 @@
   "store": "marcianise-aurno",
   "categories_expected": 16,
   "categories_downloaded": 16,
-  "unique_products_positive_price": 10094,
-  "android_food_products_positive_price": 7139,
+  "unique_products_positive_price": 10099,
+  "android_food_products_positive_price": 7141,
   "android_food_categories": 11,
   "android_low_price_rows": 469,
   "android_low_price_rows_with_kg_reference": 469,
   "categories": {
     "10001": {
       "name": "Amici animali",
-      "totalResults": 228,
-      "received": 228,
-      "positive_price_products": 228
+      "totalResults": 230,
+      "received": 230,
+      "positive_price_products": 230
     },
     "10002": {
       "name": "Acqua, bevande, vino e alcolici",
-      "totalResults": 1160,
-      "received": 1160,
-      "positive_price_products": 1160
+      "totalResults": 1161,
+      "received": 1161,
+      "positive_price_products": 1161
     },
     "10003": {
       "name": "Carne",
@@ -31,8 +31,8 @@
     },
     "10004": {
       "name": "Colazione, merenda e dolci",
-      "totalResults": 1558,
-      "received": 1558,
+      "totalResults": 1559,
+      "received": 1559,
       "positive_price_products": 1556
     },
     "10005": {
@@ -67,9 +67,9 @@
     },
     "10010": {
       "name": "Pane e pasticceria",
-      "totalResults": 452,
-      "received": 452,
-      "positive_price_products": 452
+      "totalResults": 453,
+      "received": 453,
+      "positive_price_products": 453
     },
     "10011": {
       "name": "Pesce",
@@ -103,10 +103,10 @@
     },
     "10016": {
       "name": "Tutto per la casa",
-      "totalResults": 957,
-      "received": 957,
-      "positive_price_products": 955
+      "totalResults": 958,
+      "received": 958,
+      "positive_price_products": 956
     }
   },
-  "merged_at": "2026-12-09T19:33:44.685031+00:00"
+  "merged_at": "2026-12-10T21:30:23.731436+00:00"
 }
