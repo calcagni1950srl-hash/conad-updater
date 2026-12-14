@@ -31,9 +31,9 @@
     },
     "10004": {
       "name": "Colazione, merenda e dolci",
-      "totalResults": 1552,
-      "received": 1552,
-      "positive_price_products": 1550
+      "totalResults": 1551,
+      "received": 1551,
+      "positive_price_products": 1549
     },
     "10005": {
       "name": "Cura della persona",
@@ -43,9 +43,9 @@
     },
     "10006": {
       "name": "Frutta e verdura",
-      "totalResults": 429,
-      "received": 429,
-      "positive_price_products": 423
+      "totalResults": 430,
+      "received": 430,
+      "positive_price_products": 424
     },
     "10007": {
       "name": "Gastronomia e pasta fresca",
@@ -108,5 +108,5 @@
       "positive_price_products": 936
     }
   },
-  "merged_at": "2026-12-13T20:30:11.171603+00:00"
+  "merged_at": "2026-12-14T23:36:26.041261+00:00"
 }
