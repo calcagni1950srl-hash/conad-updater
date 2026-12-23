@@ -5,11 +5,11 @@
   "store": "marcianise-aurno",
   "categories_expected": 16,
   "categories_downloaded": 16,
-  "unique_products_positive_price": 10047,
-  "android_food_products_positive_price": 7073,
+  "unique_products_positive_price": 10048,
+  "android_food_products_positive_price": 7074,
   "android_food_categories": 11,
-  "android_low_price_rows": 503,
-  "android_low_price_rows_with_kg_reference": 503,
+  "android_low_price_rows": 502,
+  "android_low_price_rows_with_kg_reference": 502,
   "categories": {
     "10001": {
       "name": "Amici animali",
@@ -19,9 +19,9 @@
     },
     "10002": {
       "name": "Acqua, bevande, vino e alcolici",
-      "totalResults": 1137,
-      "received": 1137,
-      "positive_price_products": 1136
+      "totalResults": 1138,
+      "received": 1138,
+      "positive_price_products": 1137
     },
     "10003": {
       "name": "Carne",
@@ -31,15 +31,15 @@
     },
     "10004": {
       "name": "Colazione, merenda e dolci",
-      "totalResults": 1545,
-      "received": 1545,
-      "positive_price_products": 1542
+      "totalResults": 1544,
+      "received": 1544,
+      "positive_price_products": 1541
     },
     "10005": {
       "name": "Cura della persona",
-      "totalResults": 1434,
-      "received": 1434,
-      "positive_price_products": 1434
+      "totalResults": 1432,
+      "received": 1432,
+      "positive_price_products": 1432
     },
     "10006": {
       "name": "Frutta e verdura",
@@ -55,9 +55,9 @@
     },
     "10008": {
       "name": "Gelati e surgelati",
-      "totalResults": 347,
-      "received": 347,
-      "positive_price_products": 347
+      "totalResults": 348,
+      "received": 348,
+      "positive_price_products": 348
     },
     "10009": {
       "name": "Latte, burro, uova e yogurt",
@@ -91,15 +91,15 @@
     },
     "10014": {
       "name": "Tempo libero",
-      "totalResults": 195,
-      "received": 195,
-      "positive_price_products": 195
+      "totalResults": 196,
+      "received": 196,
+      "positive_price_products": 196
     },
     "10015": {
       "name": "Tutto per il bambino",
-      "totalResults": 149,
-      "received": 149,
-      "positive_price_products": 149
+      "totalResults": 150,
+      "received": 150,
+      "positive_price_products": 150
     },
     "10016": {
       "name": "Tutto per la casa",
@@ -108,5 +108,5 @@
       "positive_price_products": 971
     }
   },
-  "merged_at": "2026-12-22T13:06:07.812230+00:00"
+  "merged_at": "2026-12-23T12:49:01.930016+00:00"
 }
