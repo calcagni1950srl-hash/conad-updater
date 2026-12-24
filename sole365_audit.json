@@ -5,8 +5,8 @@
   "store": "marcianise-aurno",
   "categories_expected": 16,
   "categories_downloaded": 16,
-  "unique_products_positive_price": 10048,
-  "android_food_products_positive_price": 7074,
+  "unique_products_positive_price": 10043,
+  "android_food_products_positive_price": 7072,
   "android_food_categories": 11,
   "android_low_price_rows": 502,
   "android_low_price_rows_with_kg_reference": 502,
@@ -19,9 +19,9 @@
     },
     "10002": {
       "name": "Acqua, bevande, vino e alcolici",
-      "totalResults": 1138,
-      "received": 1138,
-      "positive_price_products": 1137
+      "totalResults": 1137,
+      "received": 1137,
+      "positive_price_products": 1136
     },
     "10003": {
       "name": "Carne",
@@ -31,9 +31,9 @@
     },
     "10004": {
       "name": "Colazione, merenda e dolci",
-      "totalResults": 1544,
-      "received": 1544,
-      "positive_price_products": 1541
+      "totalResults": 1541,
+      "received": 1541,
+      "positive_price_products": 1538
     },
     "10005": {
       "name": "Cura della persona",
@@ -43,9 +43,9 @@
     },
     "10006": {
       "name": "Frutta e verdura",
-      "totalResults": 442,
-      "received": 442,
-      "positive_price_products": 436
+      "totalResults": 441,
+      "received": 441,
+      "positive_price_products": 435
     },
     "10007": {
       "name": "Gastronomia e pasta fresca",
@@ -67,9 +67,9 @@
     },
     "10010": {
       "name": "Pane e pasticceria",
-      "totalResults": 438,
-      "received": 438,
-      "positive_price_products": 438
+      "totalResults": 437,
+      "received": 437,
+      "positive_price_products": 437
     },
     "10011": {
       "name": "Pesce",
@@ -79,9 +79,9 @@
     },
     "10012": {
       "name": "Prodotti alimentari",
-      "totalResults": 1599,
-      "received": 1599,
-      "positive_price_products": 1599
+      "totalResults": 1603,
+      "received": 1603,
+      "positive_price_products": 1603
     },
     "10013": {
       "name": "Salumi e formaggi",
@@ -103,10 +103,10 @@
     },
     "10016": {
       "name": "Tutto per la casa",
-      "totalResults": 975,
-      "received": 975,
-      "positive_price_products": 971
+      "totalResults": 972,
+      "received": 972,
+      "positive_price_products": 968
     }
   },
-  "merged_at": "2026-12-23T12:49:01.930016+00:00"
+  "merged_at": "2026-12-24T12:55:16.131058+00:00"
 }
