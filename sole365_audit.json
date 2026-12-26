@@ -5,8 +5,8 @@
   "store": "marcianise-aurno",
   "categories_expected": 16,
   "categories_downloaded": 16,
-  "unique_products_positive_price": 10016,
-  "android_food_products_positive_price": 7062,
+  "unique_products_positive_price": 10021,
+  "android_food_products_positive_price": 7067,
   "android_food_categories": 11,
   "android_low_price_rows": 502,
   "android_low_price_rows_with_kg_reference": 502,
@@ -43,9 +43,9 @@
     },
     "10006": {
       "name": "Frutta e verdura",
-      "totalResults": 438,
-      "received": 438,
-      "positive_price_products": 432
+      "totalResults": 440,
+      "received": 440,
+      "positive_price_products": 434
     },
     "10007": {
       "name": "Gastronomia e pasta fresca",
@@ -61,9 +61,9 @@
     },
     "10009": {
       "name": "Latte, burro, uova e yogurt",
-      "totalResults": 655,
-      "received": 655,
-      "positive_price_products": 655
+      "totalResults": 656,
+      "received": 656,
+      "positive_price_products": 656
     },
     "10010": {
       "name": "Pane e pasticceria",
@@ -79,9 +79,9 @@
     },
     "10012": {
       "name": "Prodotti alimentari",
-      "totalResults": 1601,
-      "received": 1601,
-      "positive_price_products": 1601
+      "totalResults": 1603,
+      "received": 1603,
+      "positive_price_products": 1603
     },
     "10013": {
       "name": "Salumi e formaggi",
@@ -108,5 +108,5 @@
       "positive_price_products": 968
     }
   },
-  "merged_at": "2026-12-25T12:46:16.553284+00:00"
+  "merged_at": "2026-12-26T12:04:07.069479+00:00"
 }
