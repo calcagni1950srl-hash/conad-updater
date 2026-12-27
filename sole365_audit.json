@@ -5,8 +5,8 @@
   "store": "marcianise-aurno",
   "categories_expected": 16,
   "categories_downloaded": 16,
-  "unique_products_positive_price": 10021,
-  "android_food_products_positive_price": 7067,
+  "unique_products_positive_price": 10020,
+  "android_food_products_positive_price": 7066,
   "android_food_categories": 11,
   "android_low_price_rows": 502,
   "android_low_price_rows_with_kg_reference": 502,
@@ -43,9 +43,9 @@
     },
     "10006": {
       "name": "Frutta e verdura",
-      "totalResults": 440,
-      "received": 440,
-      "positive_price_products": 434
+      "totalResults": 439,
+      "received": 439,
+      "positive_price_products": 433
     },
     "10007": {
       "name": "Gastronomia e pasta fresca",
@@ -108,5 +108,5 @@
       "positive_price_products": 968
     }
   },
-  "merged_at": "2026-12-26T12:04:07.069479+00:00"
+  "merged_at": "2026-12-27T12:15:12.216718+00:00"
 }
