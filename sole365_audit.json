@@ -5,8 +5,8 @@
   "store": "marcianise-aurno",
   "categories_expected": 16,
   "categories_downloaded": 16,
-  "unique_products_positive_price": 10002,
-  "android_food_products_positive_price": 7050,
+  "unique_products_positive_price": 9997,
+  "android_food_products_positive_price": 7046,
   "android_food_categories": 11,
   "android_low_price_rows": 502,
   "android_low_price_rows_with_kg_reference": 502,
@@ -31,9 +31,9 @@
     },
     "10004": {
       "name": "Colazione, merenda e dolci",
-      "totalResults": 1537,
-      "received": 1537,
-      "positive_price_products": 1535
+      "totalResults": 1535,
+      "received": 1535,
+      "positive_price_products": 1533
     },
     "10005": {
       "name": "Cura della persona",
@@ -43,15 +43,15 @@
     },
     "10006": {
       "name": "Frutta e verdura",
-      "totalResults": 437,
-      "received": 437,
-      "positive_price_products": 431
+      "totalResults": 435,
+      "received": 435,
+      "positive_price_products": 429
     },
     "10007": {
       "name": "Gastronomia e pasta fresca",
-      "totalResults": 217,
-      "received": 217,
-      "positive_price_products": 217
+      "totalResults": 219,
+      "received": 219,
+      "positive_price_products": 219
     },
     "10008": {
       "name": "Gelati e surgelati",
@@ -67,9 +67,9 @@
     },
     "10010": {
       "name": "Pane e pasticceria",
-      "totalResults": 433,
-      "received": 433,
-      "positive_price_products": 433
+      "totalResults": 434,
+      "received": 434,
+      "positive_price_products": 434
     },
     "10011": {
       "name": "Pesce",
@@ -79,9 +79,9 @@
     },
     "10012": {
       "name": "Prodotti alimentari",
-      "totalResults": 1598,
-      "received": 1598,
-      "positive_price_products": 1598
+      "totalResults": 1595,
+      "received": 1595,
+      "positive_price_products": 1595
     },
     "10013": {
       "name": "Salumi e formaggi",
@@ -103,10 +103,10 @@
     },
     "10016": {
       "name": "Tutto per la casa",
-      "totalResults": 970,
-      "received": 970,
-      "positive_price_products": 966
+      "totalResults": 969,
+      "received": 969,
+      "positive_price_products": 965
     }
   },
-  "merged_at": "2026-12-30T13:18:30.349311+00:00"
+  "merged_at": "2026-12-31T13:36:28.007049+00:00"
 }
