@@ -5,23 +5,23 @@
   "store": "marcianise-aurno",
   "categories_expected": 16,
   "categories_downloaded": 16,
-  "unique_products_positive_price": 9975,
-  "android_food_products_positive_price": 7037,
+  "unique_products_positive_price": 9984,
+  "android_food_products_positive_price": 7045,
   "android_food_categories": 11,
   "android_low_price_rows": 502,
   "android_low_price_rows_with_kg_reference": 502,
   "categories": {
     "10001": {
       "name": "Amici animali",
-      "totalResults": 224,
-      "received": 224,
-      "positive_price_products": 224
+      "totalResults": 225,
+      "received": 225,
+      "positive_price_products": 225
     },
     "10002": {
       "name": "Acqua, bevande, vino e alcolici",
-      "totalResults": 1129,
-      "received": 1129,
-      "positive_price_products": 1129
+      "totalResults": 1131,
+      "received": 1131,
+      "positive_price_products": 1131
     },
     "10003": {
       "name": "Carne",
@@ -33,13 +33,13 @@
       "name": "Colazione, merenda e dolci",
       "totalResults": 1535,
       "received": 1535,
-      "positive_price_products": 1532
+      "positive_price_products": 1533
     },
     "10005": {
       "name": "Cura della persona",
-      "totalResults": 1404,
-      "received": 1404,
-      "positive_price_products": 1403
+      "totalResults": 1406,
+      "received": 1406,
+      "positive_price_products": 1406
     },
     "10006": {
       "name": "Frutta e verdura",
@@ -55,15 +55,15 @@
     },
     "10008": {
       "name": "Gelati e surgelati",
-      "totalResults": 346,
-      "received": 346,
-      "positive_price_products": 346
+      "totalResults": 347,
+      "received": 347,
+      "positive_price_products": 347
     },
     "10009": {
       "name": "Latte, burro, uova e yogurt",
-      "totalResults": 658,
-      "received": 658,
-      "positive_price_products": 658
+      "totalResults": 659,
+      "received": 659,
+      "positive_price_products": 659
     },
     "10010": {
       "name": "Pane e pasticceria",
@@ -79,21 +79,21 @@
     },
     "10012": {
       "name": "Prodotti alimentari",
-      "totalResults": 1595,
-      "received": 1595,
-      "positive_price_products": 1595
+      "totalResults": 1597,
+      "received": 1597,
+      "positive_price_products": 1597
     },
     "10013": {
       "name": "Salumi e formaggi",
       "totalResults": 429,
       "received": 429,
-      "positive_price_products": 428
+      "positive_price_products": 429
     },
     "10014": {
       "name": "Tempo libero",
-      "totalResults": 195,
-      "received": 195,
-      "positive_price_products": 195
+      "totalResults": 196,
+      "received": 196,
+      "positive_price_products": 196
     },
     "10015": {
       "name": "Tutto per il bambino",
@@ -103,10 +103,10 @@
     },
     "10016": {
       "name": "Tutto per la casa",
-      "totalResults": 969,
-      "received": 969,
-      "positive_price_products": 965
+      "totalResults": 965,
+      "received": 965,
+      "positive_price_products": 961
     }
   },
-  "merged_at": "2027-01-01T14:04:34.925865+00:00"
+  "merged_at": "2027-01-02T12:45:43.796908+00:00"
 }
